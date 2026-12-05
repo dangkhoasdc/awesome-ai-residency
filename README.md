@@ -139,3 +139,4 @@ Hands-on supervised projects:
 - [Google AI Interview questions](https://medium.com/acing-ai/google-ai-interview-questions-acing-the-ai-interview-1791ad7dc3ae)
 - [Microsoft AI Interview questions](https://medium.com/acing-ai/microsoft-ai-interview-questions-acing-the-ai-interview-be6972f790ea)
 - [Writing a Google AI Residency Cover Letter](https://colinraffel.com/blog/writing-a-google-ai-residency-cover-letter.html)
+- [Google People Analytics PhD Internship 2027: Eligibility, Pay and How to Apply](https://worldopportunitieshub.com/opportunities/internship/google-people-analytics-phd-internship-2027-in-the-usa-paid)
